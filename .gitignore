@@ -1,3 +1,26 @@
+# Private hardware design: never publish
+hardware/
+Gerber/
+docs/pinout.xlsx
+docs/components.xlsx
+docs/datasheets/
+*.PcbDoc
+*.SchDoc
+*.PrjPcb
+*.step
+*.stp
+*.IntLib
+*.SchLib
+*.PcbLib
+*.OutJob
+*.pdf
 Project Logs*/
 __Previews/
 History/
+
+# Vivado / Vitis build output
+vivado/
+*.jou
+*.log
+*.str
+.Xil/
